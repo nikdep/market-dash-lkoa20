@@ -1602,5 +1602,5 @@ telegram,AzazelNews (Telegram),1042291,2026-09-24 15:24:47,BA,BA,60m,yes,2026-09
 telegram,AzazelNews (Telegram),1042298,2026-09-24 15:28:16,PLTR,PLTR,60m,yes,2026-09-24 15:30,192.53,,,,,0.042,0.086,-1.491,-1.983,0.042,0.086,192.6101,189.6600,192.6101,,,no 5m/15m (finer than bar); no volume baseline
 telegram,AzazelNews (Telegram),1042660,2026-09-25 15:18:54,FRVO,FRVO,60m,yes,2026-09-25 15:30,15.12,,,,,0.364,0.230,-6.713,-6.086,0.364,0.230,15.1750,14.1050,15.1750,,,no 5m/15m (finer than bar); no volume baseline
 telegram,AzazelNews (Telegram),1044574,2026-09-30 15:24:53,NVTS,NVTS,60m,yes,2026-09-30 15:30,11.615,,,,,0.000,0.509,4.305,4.607,0.000,0.509,11.6150,12.1150,11.6150,,,no 5m/15m (finer than bar); no volume baseline
-telegram,AzazelNews (Telegram),1045466,2026-10-02 16:41:48,NNE,NNE,5m,no,2026-10-05 09:30,15.7,-0.503,-0.647,-0.255,-0.378,0.446,0.059,5.064,3.836,-1.274,-1.956,15.7700,16.4950,15.5000,,,no volume baseline
-telegram,AzazelNews (Telegram),1045467,2026-10-02 16:42:22,PLTR,PLTR,5m,no,2026-10-05 09:30,189.15,0.849,0.704,1.671,1.547,-0.307,-0.694,1.549,0.321,0.148,-0.534,188.5701,192.0799,189.4299,,,no volume baseline
+telegram,AzazelNews (Telegram),1045466,2026-10-02 16:41:48,NNE,NNE,60m,no,2026-10-05 09:30,15.7,,,,,0.446,0.059,5.064,3.836,-1.274,-1.956,15.7700,16.4950,15.5000,1.2,20,no 5m/15m (finer than bar)
+telegram,AzazelNews (Telegram),1045467,2026-10-02 16:42:22,PLTR,PLTR,60m,no,2026-10-05 09:30,189.15,,,,,-0.307,-0.694,1.549,0.321,0.148,-0.534,188.5701,192.0799,189.4299,0.77,20,no 5m/15m (finer than bar)
