@@ -1037,3 +1037,6 @@ x,BubleQe,2130428553812717599,2026-12-08 17:25:23,CPX.TO,CPX.TO,,,,,,,,,,,,,,,,,
 x,BubleQe,2130491143666413867,2026-12-08 21:34:05,TOU.TO,TOU.TO,,,,,,,,,,,,,,,,,,,,no session yet after post
 x,BubleQe,2130533189496266766,2026-12-09 00:21:10,ALA,ALA,,,,,,,,,,,,,,,,,,,,no session yet after post
 x,BubleQe,2130533189496266766,2026-12-09 00:21:10,CR.TO,CR.TO,,,,,,,,,,,,,,,,,,,,no Yahoo bars for symbol (http 404)
+x,QuiverQuant,2130670648825352296,2026-12-09 09:27:23,MRVL,MRVL,1m,no,2026-12-09 09:30,146.4,3.094,,3.357,,3.825,,,,,,151.9999,,,0.55,20,no 1d/close; SPY not trading at base
+x,QuiverQuant,2130687371414765645,2026-12-09 10:33:50,NVDA,NVDA,15m,yes,2026-12-09 10:45,132.7378,,,0.134,,0.258,,,,,,133.0800,,,,,no 5m/1d/close; SPY not trading at base; no volume baseline
+x,BubleQe,2130711521793880531,2026-12-09 12:09:48,SRX,SRX,,,,,,,,,,,,,,,,,,,,no Yahoo bars for symbol (http 404)
