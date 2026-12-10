@@ -1060,3 +1060,10 @@ x,BubleQe,2130746223594451166,2026-12-09 14:27:41,TOU.TO,TOU.TO,1m,yes,2026-12-0
 x,BubleQe,2130851153684705765,2026-12-09 21:24:38,HR.UN,HR.UN,,,,,,,,,,,,,,,,,,,,no Yahoo bars for symbol (http 404)
 x,BubleQe,2130852368371826740,2026-12-09 21:29:28,HR.UN,HR.UN,,,,,,,,,,,,,,,,,,,,no Yahoo bars for symbol (http 404)
 x,BubleQe,2130862640260100575,2026-12-09 22:10:17,HR.UN,HR.UN,,,,,,,,,,,,,,,,,,,,no Yahoo bars for symbol (http 404)
+x,BubleQe,2131062394638233839,2026-12-10 11:24:02,ABXX.TO,ABXX.TO,15m,yes,2026-12-10 11:30,14.48,,,-1.726,,,,,,,,,,,,,no 5m/1h/1d/close; no volume baseline
+x,BubleQe,2131066131540844825,2026-12-10 11:38:53,CVE,CVE.TO,15m,yes,2026-12-10 11:45,39.64,,,0.378,,,,,,,,,,,,,no 5m/1h/1d/close; no volume baseline
+x,BubleQe,2131066131540844825,2026-12-10 11:38:53,CVE.TO,CVE.TO,15m,yes,2026-12-10 11:45,39.64,,,0.378,,,,,,,,,,,,,no 5m/1h/1d/close; no volume baseline
+x,BubleQe,2131069558744285548,2026-12-10 11:52:30,CNQ,CNQ,15m,yes,2026-12-10 12:00,46.705,,,0.096,,,,,,,,,,,,,no 5m/1h/1d/close; no volume baseline
+x,BubleQe,2131069558744285548,2026-12-10 11:52:30,CNQ.TO,CNQ.TO,15m,yes,2026-12-10 12:00,67.18,,,0.134,,,,,,,,,,,,,no 5m/1h/1d/close; no volume baseline
+x,BubleQe,2131070033141039374,2026-12-10 11:54:23,CNQ,CNQ,15m,yes,2026-12-10 12:00,46.705,,,0.096,,,,,,,,,,,,,no 5m/1h/1d/close; no volume baseline
+x,BubleQe,2131070033141039374,2026-12-10 11:54:23,CNQ.TO,CNQ.TO,15m,yes,2026-12-10 12:00,67.18,,,0.134,,,,,,,,,,,,,no 5m/1h/1d/close; no volume baseline
