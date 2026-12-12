@@ -1,2 +1,2 @@
 symbol,name,kind,platform,status,note,yahoo,price_usd,price_cad,prev_close_usd,chg_1d_pct,currency,as_of_et,fx_usdcad,fx_asof,price_error
-ONDO,Ondo Finance,holding,Crypto.com,held,Held on Crypto.com (research watch only),ONDO-USD,0.21787,0.313341,0.224674,-3.03,USD,2026-12-11T21:40:31-05:00,1.4381999969482422,2026-12-12,
+ONDO,Ondo Finance,holding,Crypto.com,held,Held on Crypto.com (research watch only),ONDO-USD,0.21643,0.31127,0.224674,-3.67,USD,2026-12-12T07:26:17-05:00,1.4381999969482422,2026-12-12,<urlopen error _ssl.c:1012: The handshake operation timed out>
