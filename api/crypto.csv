@@ -1,2 +1,2 @@
 symbol,name,kind,platform,status,note,yahoo,price_usd,price_cad,prev_close_usd,chg_1d_pct,currency,as_of_et,fx_usdcad,fx_asof,price_error
-ONDO,Ondo Finance,holding,Crypto.com,held,Held on Crypto.com (research watch only),ONDO-USD,0.15866,0.227534,0.157296,0.87,USD,2026-12-25T21:34:27-05:00,1.4341000318527222,2026-12-26,
+ONDO,Ondo Finance,holding,Crypto.com,held,Held on Crypto.com (research watch only),ONDO-USD,0.15349,0.22012,0.157296,-2.42,USD,2026-12-26T18:06:05-05:00,1.4341000318527222,2026-12-26,
